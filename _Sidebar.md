@@ -1,3 +1,3 @@
 
-Gameplay
-Version History
+`Gameplay`
+`Version History`
